@@ -15,6 +15,22 @@ spec:
   hostnames:
     - flakemill.axis.scottmckendry.tech
   rules:
+    # SSE endpoints (/events is a permanent stream, /log-events/* streams until
+    # the build finishes). Envoy's default 15s route timeout is a *total*
+    # response timer, so it resets these streams mid-response -- the browser
+    # reports NS_ERROR_NET_PARTIAL_TRANSFER. A zero request timeout disables it.
+    - matches:
+        - path:
+            type: Exact
+            value: /events
+        - path:
+            type: PathPrefix
+            value: /log-events/
+      backendRefs:
+        - name: flakemill
+          port: 8080
+      timeouts:
+        request: "0s"
     - backendRefs:
         - name: flakemill
           port: 8080
