@@ -8,7 +8,6 @@ resources:
   - pvc.yaml
   - release.yaml
   - httproute.yaml
-  - akahu-actual
   - backup.secret.sops.yaml
   - backup-config.yaml
 
