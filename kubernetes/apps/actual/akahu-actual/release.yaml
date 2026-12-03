@@ -24,7 +24,7 @@ spec:
           tag:
             image:
               repository: ghcr.io/scottmckendry/akahu-actual
-              tag: v0.15.0@sha256:ef6c36209cf0ae9b3d2c4e1af6758561344e97e74bfe06cae1d5865a134246cb
+              tag: v0.15.1@sha256:a04e309a65f05ac14f69737df3c9cfcd1ded934f30232aee6776dc08a1b5858f
             envFrom:
               - secretRef:
                   name: akahu-actual-secret
