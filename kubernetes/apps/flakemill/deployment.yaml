@@ -23,7 +23,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: flakemill
-          image: ghcr.io/scottmckendry/flakemill:v0.6.0@sha256:62cdd3c0ba38d29249234aff1fc0f293d471be9676ea9c09179b8983e2567a87
+          image: ghcr.io/scottmckendry/flakemill:v0.6.1@sha256:74f34a13ad16d7f0f8843250bb46d73bd0ea1ff3e4cedf222e92bff614784df9
           imagePullPolicy: IfNotPresent
           # nix inside the container needs a real /dev (mknod etc.)
           securityContext:
