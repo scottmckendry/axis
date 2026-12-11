@@ -62,6 +62,12 @@ spec:
         superuser: false
         passwordSecret:
           name: gatus-secret
+      - name: openwebui
+        ensure: present
+        login: true
+        superuser: false
+        passwordSecret:
+          name: openwebui-secret
 
   externalClusters:
     - name: postgresql-backup
