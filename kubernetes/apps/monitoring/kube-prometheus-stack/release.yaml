@@ -14,6 +14,10 @@ spec:
     # https://github.com/prometheus-community/helm-charts/blob/main/charts/kube-prometheus-stack/values.yaml
     namespaceOverride: monitoring
 
+    crds:
+      upgradeJob:
+        enabled: true
+
     defaultRules:
       rules:
         kubeControllerManager: false
